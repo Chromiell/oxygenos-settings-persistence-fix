@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.idsig
+
+# Gradle / IDE / local SDK config
+.gradle/
+local.properties
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Signing keys: never commit private keys or keystores
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
